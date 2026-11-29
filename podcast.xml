@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                        <item>
+                                                                                                                                                                            <item>
+      <title>PocketBase has moved off GitHub & Tech Brief - Nov 29</title>
+      <itunes:title>PocketBase has moved off GitHub & Tech Brief - Nov 29</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: PocketBase has moved off GitHub, Audible removes download option for purchased audiobooks, and Show HN: I made a tiny live replica of SFO.</description>
+      <itunes:summary>In today's 3-minute brief: PocketBase has moved off GitHub, Audible removes download option for purchased audiobooks, and Show HN: I made a tiny live replica of SFO.</itunes:summary>
+      <pubDate>Sun, 29 Nov 2026 06:00:22 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-11-29_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3759596"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-11-29</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Atari Homebrew Awards Cancelled & Tech Brief - Nov 28</title>
       <itunes:title>Atari Homebrew Awards Cancelled & Tech Brief - Nov 28</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
