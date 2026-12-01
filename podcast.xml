@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                <item>
+                                                                                                                                                                                    <item>
+      <title>Initial Assessment of Anthropic's Findings on Latt & Tech Brief - Dec 01</title>
+      <itunes:title>Initial Assessment of Anthropic's Findings on Latt & Tech Brief - Dec 01</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG), Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf], and Best Buy will officially sell physical media in stores again.</description>
+      <itunes:summary>In today's 3-minute brief: Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG), Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf], and Best Buy will officially sell physical media in stores again.</itunes:summary>
+      <pubDate>Tue, 01 Dec 2026 06:00:06 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-01_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3849452"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-01</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Claude and I found a dwarf planet candidate & Tech Brief - Nov 30</title>
       <itunes:title>Claude and I found a dwarf planet candidate & Tech Brief - Nov 30</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
