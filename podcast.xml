@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                    <item>
+                                                                                                                                                                                        <item>
+      <title>Amazon Ergo: A fast, cost-effective open-weights m & Tech Brief - Dec 02</title>
+      <itunes:title>Amazon Ergo: A fast, cost-effective open-weights m & Tech Brief - Dec 02</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Amazon Ergo: A fast, cost-effective open-weights model, Can we stop with the vulnerability fear, uncertainty and doubt, please, and Advent of Code 2026.</description>
+      <itunes:summary>In today's 3-minute brief: Amazon Ergo: A fast, cost-effective open-weights model, Can we stop with the vulnerability fear, uncertainty and doubt, please, and Advent of Code 2026.</itunes:summary>
+      <pubDate>Wed, 02 Dec 2026 06:00:07 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-02_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3771692"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-02</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Initial Assessment of Anthropic's Findings on Latt & Tech Brief - Dec 01</title>
       <itunes:title>Initial Assessment of Anthropic's Findings on Latt & Tech Brief - Dec 01</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
