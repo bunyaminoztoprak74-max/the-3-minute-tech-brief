@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                        <item>
+                                                                                                                                                                                            <item>
+      <title>NSA advises immediate transition to post-quantum c & Tech Brief - Dec 03</title>
+      <itunes:title>NSA advises immediate transition to post-quantum c & Tech Brief - Dec 03</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: NSA advises immediate transition to post-quantum cryptography, Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth, and What to Make of the NSA Advisory.</description>
+      <itunes:summary>In today's 3-minute brief: NSA advises immediate transition to post-quantum cryptography, Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth, and What to Make of the NSA Advisory.</itunes:summary>
+      <pubDate>Thu, 03 Dec 2026 06:00:03 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-03_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3810860"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-03</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights m & Tech Brief - Dec 02</title>
       <itunes:title>Amazon Ergo: A fast, cost-effective open-weights m & Tech Brief - Dec 02</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
