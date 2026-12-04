@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                            <item>
+                                                                                                                                                                                                <item>
+      <title>I quit big tech to build with AI & Tech Brief - Dec 04</title>
+      <itunes:title>I quit big tech to build with AI & Tech Brief - Dec 04</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: I quit big tech to build with AI, Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090, and How far behind are open-weight models?.</description>
+      <itunes:summary>In today's 3-minute brief: I quit big tech to build with AI, Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090, and How far behind are open-weight models?.</itunes:summary>
+      <pubDate>Fri, 04 Dec 2026 06:00:07 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-04_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3773996"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-04</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>NSA advises immediate transition to post-quantum c & Tech Brief - Dec 03</title>
       <itunes:title>NSA advises immediate transition to post-quantum c & Tech Brief - Dec 03</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
