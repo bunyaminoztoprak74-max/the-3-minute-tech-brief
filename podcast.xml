@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                        <item>
+      <title>Owls in Towels & Tech Brief - Dec 06</title>
+      <itunes:title>Owls in Towels & Tech Brief - Dec 06</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Owls in Towels, Joint statement from Anthropic and OpenAI on recent advances in cryptography, and The bitter lesson for agent memory.</description>
+      <itunes:summary>In today's 3-minute brief: Owls in Towels, Joint statement from Anthropic and OpenAI on recent advances in cryptography, and The bitter lesson for agent memory.</itunes:summary>
+      <pubDate>Sun, 06 Dec 2026 06:00:03 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-06_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3701996"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-06</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>My OpenAI Dot made a discovery without me asking & Tech Brief - Dec 05</title>
       <itunes:title>My OpenAI Dot made a discovery without me asking & Tech Brief - Dec 05</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
