@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                <item>
+      <title>Unprivileged users can hijack TCP ports on Linux k & Tech Brief - Dec 08</title>
+      <itunes:title>Unprivileged users can hijack TCP ports on Linux k & Tech Brief - Dec 08</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Unprivileged users can hijack TCP ports on Linux kernels since 4.11, Thank You HN: Six Years of Mathematics, and Neural Deformable Optimizer: a learned iterative solver for cloth simulation.</description>
+      <itunes:summary>In today's 3-minute brief: Unprivileged users can hijack TCP ports on Linux kernels since 4.11, Thank You HN: Six Years of Mathematics, and Neural Deformable Optimizer: a learned iterative solver for cloth simulation.</itunes:summary>
+      <pubDate>Tue, 08 Dec 2026 06:00:20 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-08_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3820652"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-08</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Making open-source models reliable research assist & Tech Brief - Dec 07</title>
       <itunes:title>Making open-source models reliable research assist & Tech Brief - Dec 07</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
