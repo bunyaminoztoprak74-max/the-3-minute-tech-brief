@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                        <item>
+      <title>The internet needs new locks. Don't let NSA pick t & Tech Brief - Dec 10</title>
+      <itunes:title>The internet needs new locks. Don't let NSA pick t & Tech Brief - Dec 10</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: The internet needs new locks. Don't let NSA pick them, Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6), and Always the one reaching out? Good. Stay that way..</description>
+      <itunes:summary>In today's 3-minute brief: The internet needs new locks. Don't let NSA pick them, Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6), and Always the one reaching out? Good. Stay that way..</itunes:summary>
+      <pubDate>Thu, 10 Dec 2026 06:00:04 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-10_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3869036"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-10</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Nano Banana 3 & Tech Brief - Dec 09</title>
       <itunes:title>Nano Banana 3 & Tech Brief - Dec 09</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
