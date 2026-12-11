@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                            <item>
+      <title>GitLab pushes a prompt injection to every instance & Tech Brief - Dec 11</title>
+      <itunes:title>GitLab pushes a prompt injection to every instance & Tech Brief - Dec 11</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: GitLab pushes a prompt injection to every instance, Pretraining Data Can Play a Large Role in Misalignment, and Bring back netbooks please.</description>
+      <itunes:summary>In today's 3-minute brief: GitLab pushes a prompt injection to every instance, Pretraining Data Can Play a Large Role in Misalignment, and Bring back netbooks please.</itunes:summary>
+      <pubDate>Fri, 11 Dec 2026 06:00:03 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-11_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3714092"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-11</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>The internet needs new locks. Don't let NSA pick t & Tech Brief - Dec 10</title>
       <itunes:title>The internet needs new locks. Don't let NSA pick t & Tech Brief - Dec 10</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
