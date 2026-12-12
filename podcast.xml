@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                <item>
+      <title>GPT-6.3 Astra & Tech Brief - Dec 12</title>
+      <itunes:title>GPT-6.3 Astra & Tech Brief - Dec 12</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: GPT-6.3 Astra, Cosmopolitan v5.0, and Portable Markdown – A PDF Alternative.</description>
+      <itunes:summary>In today's 3-minute brief: GPT-6.3 Astra, Cosmopolitan v5.0, and Portable Markdown – A PDF Alternative.</itunes:summary>
+      <pubDate>Sat, 12 Dec 2026 06:00:03 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-12_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3715820"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-12</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>GitLab pushes a prompt injection to every instance & Tech Brief - Dec 11</title>
       <itunes:title>GitLab pushes a prompt injection to every instance & Tech Brief - Dec 11</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
