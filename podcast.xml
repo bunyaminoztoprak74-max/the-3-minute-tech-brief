@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                        <item>
+      <title>Mistral 5 Nano and Flash & Tech Brief - Dec 18</title>
+      <itunes:title>Mistral 5 Nano and Flash & Tech Brief - Dec 18</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Mistral 5 Nano and Flash, Bill C-22's passage is a generational mistake, and Keycloak authentication bypass/account takeover vulnerability.</description>
+      <itunes:summary>In today's 3-minute brief: Mistral 5 Nano and Flash, Bill C-22's passage is a generational mistake, and Keycloak authentication bypass/account takeover vulnerability.</itunes:summary>
+      <pubDate>Fri, 18 Dec 2026 06:11:29 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-18_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3756716"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-18</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Tell HN: Canada just passed privacy-destroying Bil & Tech Brief - Dec 17</title>
       <itunes:title>Tell HN: Canada just passed privacy-destroying Bil & Tech Brief - Dec 17</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
