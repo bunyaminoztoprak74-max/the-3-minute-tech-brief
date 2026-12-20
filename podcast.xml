@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                <item>
+      <title>Don't pay Claude API rates & Tech Brief - Dec 20</title>
+      <itunes:title>Don't pay Claude API rates & Tech Brief - Dec 20</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Don't pay Claude API rates, Claudnt: A chatbot that refuses every request, and Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.</description>
+      <itunes:summary>In today's 3-minute brief: Don't pay Claude API rates, Claudnt: A chatbot that refuses every request, and Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code.</itunes:summary>
+      <pubDate>Sun, 20 Dec 2026 06:01:21 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-20_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3783212"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-20</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Three bugs in Anthropic's verified Rattle parser & Tech Brief - Dec 19</title>
       <itunes:title>Three bugs in Anthropic's verified Rattle parser & Tech Brief - Dec 19</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
