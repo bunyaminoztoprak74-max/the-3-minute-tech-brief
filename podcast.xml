@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                            <item>
+      <title>Starship Caught & Tech Brief - Dec 23</title>
+      <itunes:title>Starship Caught & Tech Brief - Dec 23</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Starship Caught, Tell HN: Upvote interesting stories on /newest, and Mistral Discovery: Frontier AI in the hands of scientists.</description>
+      <itunes:summary>In today's 3-minute brief: Starship Caught, Tell HN: Upvote interesting stories on /newest, and Mistral Discovery: Frontier AI in the hands of scientists.</itunes:summary>
+      <pubDate>Wed, 23 Dec 2026 06:02:24 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-23_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3742892"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-23</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Opus 5.6 can't write a tokenizer & Tech Brief - Dec 22</title>
       <itunes:title>Opus 5.6 can't write a tokenizer & Tech Brief - Dec 22</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
