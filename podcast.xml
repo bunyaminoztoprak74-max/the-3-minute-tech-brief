@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                            <item>
+      <title>Dav1d 1.6.0 Concorde & Tech Brief - Dec 27</title>
+      <itunes:title>Dav1d 1.6.0 Concorde & Tech Brief - Dec 27</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Dav1d 1.6.0 Concorde, Frontier AI arrives in laptop-sized open models approximately 11 months later, and Filling arbitrary shapes with non-overlapping procedural floral patterns.</description>
+      <itunes:summary>In today's 3-minute brief: Dav1d 1.6.0 Concorde, Frontier AI arrives in laptop-sized open models approximately 11 months later, and Filling arbitrary shapes with non-overlapping procedural floral patterns.</itunes:summary>
+      <pubDate>Sun, 27 Dec 2026 11:21:53 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-27_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3837356"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-27</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Freenet 1.0 & Tech Brief - Dec 26</title>
       <itunes:title>Freenet 1.0 & Tech Brief - Dec 26</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
