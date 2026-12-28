@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                <item>
+      <title>M4 Max on Linux: up to 2.8× the battery life & Tech Brief - Dec 28</title>
+      <itunes:title>M4 Max on Linux: up to 2.8× the battery life & Tech Brief - Dec 28</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: M4 Max on Linux: up to 2.8× the battery life, Anthropic trying to hide submissions on HN wrt kill authority for Claude, and Pulling up the ladder, locking down the future.</description>
+      <itunes:summary>In today's 3-minute brief: M4 Max on Linux: up to 2.8× the battery life, Anthropic trying to hide submissions on HN wrt kill authority for Claude, and Pulling up the ladder, locking down the future.</itunes:summary>
+      <pubDate>Mon, 28 Dec 2026 06:00:06 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-28_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3803948"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-28</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Dav1d 1.6.0 Concorde & Tech Brief - Dec 27</title>
       <itunes:title>Dav1d 1.6.0 Concorde & Tech Brief - Dec 27</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
