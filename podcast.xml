@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                    <item>
+      <title>Claymation with Three.js & Tech Brief - Dec 29</title>
+      <itunes:title>Claymation with Three.js & Tech Brief - Dec 29</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Claymation with Three.js, What will enter the public domain in 2027?, and Time to DeClaude.</description>
+      <itunes:summary>In today's 3-minute brief: Claymation with Three.js, What will enter the public domain in 2027?, and Time to DeClaude.</itunes:summary>
+      <pubDate>Tue, 29 Dec 2026 06:00:04 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-29_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3677804"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-29</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>M4 Max on Linux: up to 2.8× the battery life & Tech Brief - Dec 28</title>
       <itunes:title>M4 Max on Linux: up to 2.8× the battery life & Tech Brief - Dec 28</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
