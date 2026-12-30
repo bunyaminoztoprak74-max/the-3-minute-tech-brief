@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                                                        <item>
+      <title>A 26-year-old glibc bug that gives you root withou & Tech Brief - Dec 30</title>
+      <itunes:title>A 26-year-old glibc bug that gives you root withou & Tech Brief - Dec 30</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: A 26-year-old glibc bug that gives you root without a password, Happy 17th Birthday to Krebsonsecurity.com, and Ask HN: Best short but information dense books?.</description>
+      <itunes:summary>In today's 3-minute brief: A 26-year-old glibc bug that gives you root without a password, Happy 17th Birthday to Krebsonsecurity.com, and Ask HN: Best short but information dense books?.</itunes:summary>
+      <pubDate>Wed, 30 Dec 2026 06:01:44 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-30_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3775148"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-30</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Claymation with Three.js & Tech Brief - Dec 29</title>
       <itunes:title>Claymation with Three.js & Tech Brief - Dec 29</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
