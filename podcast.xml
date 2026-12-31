@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                            <item>
+      <title>NIST – Cryptographic Algorithm Transitions & Tech Brief - Dec 31</title>
+      <itunes:title>NIST – Cryptographic Algorithm Transitions & Tech Brief - Dec 31</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: NIST – Cryptographic Algorithm Transitions, Ladybird is now available for Windows, and How LLMs work, an intuitive and visual guide.</description>
+      <itunes:summary>In today's 3-minute brief: NIST – Cryptographic Algorithm Transitions, Ladybird is now available for Windows, and How LLMs work, an intuitive and visual guide.</itunes:summary>
+      <pubDate>Thu, 31 Dec 2026 06:00:04 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2026-12-31_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3744044"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2026-12-31</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>A 26-year-old glibc bug that gives you root withou & Tech Brief - Dec 30</title>
       <itunes:title>A 26-year-old glibc bug that gives you root withou & Tech Brief - Dec 30</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
