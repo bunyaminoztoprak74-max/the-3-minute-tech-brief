@@ -18,7 +18,23 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
 
-                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                    <item>
+      <title>Ask HN: What tools are you using to avoid AI lock  & Tech Brief - Jan 02</title>
+      <itunes:title>Ask HN: What tools are you using to avoid AI lock  & Tech Brief - Jan 02</itunes:title>
+      <itunes:author>Bünyamin Öztoprak</itunes:author>
+      <description>In today's 3-minute brief: Ask HN: What tools are you using to avoid AI lock in?, TRELLIS.3, and 2026 in LLMs: The year of tools in a loop.</description>
+      <itunes:summary>In today's 3-minute brief: Ask HN: What tools are you using to avoid AI lock in?, TRELLIS.3, and 2026 in LLMs: The year of tools in a loop.</itunes:summary>
+      <pubDate>Sat, 02 Jan 2027 06:00:08 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/bunyaminoztoprak74-max/the-3-minute-tech-brief/main/episodes/Podcast_2027-01-02_en.mp3" 
+                 type="audio/mpeg" 
+                 length="3729644"/>
+      <guid isPermaLink="false">the-3-minute-tech-brief-ep-2027-01-02</guid>
+      <itunes:duration>01:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>River-1-Base: 2.66T-parameter open-weight model & Tech Brief - Jan 01</title>
       <itunes:title>River-1-Base: 2.66T-parameter open-weight model & Tech Brief - Jan 01</itunes:title>
       <itunes:author>Bünyamin Öztoprak</itunes:author>
